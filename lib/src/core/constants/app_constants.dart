@@ -1,0 +1,4 @@
+class AppConstants {
+  static const defaultProfileImage =
+      'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80';
+}
